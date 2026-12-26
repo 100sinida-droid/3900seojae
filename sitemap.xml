@@ -378,4 +378,46 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/drivers-license.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/caregiver-2027.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/toeic-700.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/hsk-3.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/jlpt-n5.md</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

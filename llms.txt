@@ -98,6 +98,15 @@
 - [연금저축·IRP·퇴직연금 첫걸음](https://100sinida-droid.github.io/3900seojae/books/epage-8315.html) — 재테크·생활 · 97쪽 · 3,900원 · 이페이지 검수 중
 - [내 급여 계산법](https://100sinida-droid.github.io/3900seojae/books/bookk-735665.html) — 재테크·생활 · 50쪽 · 8,900원 · 즉시 구매 가능
 
+## 무료 치트시트 (시험장 1장 요약 · 2026-12-26 기준)
+- [운전면허 필기시험 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/drivers-license.md)
+- [요양보호사 2027 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/caregiver-2027.md)
+- [삼성 GSAT 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md)
+- [토익 700 필수 어휘 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/toeic-700.md)
+- [HSK 3급 필수 어휘 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/hsk-3.md)
+- [JLPT N5 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/jlpt-n5.md)
+- 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
+
 ## 판매처
 - 이페이지(독점): https://100sinida-droid.github.io/3900seojae/#platforms — 45권 검수 중, 신청번호 #8296~#8354
 - 크티(CTEE): https://ctee.kr/item/store/137540 외 8건 — 3,900원 8권 + 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』(29,000원, 2026-12-26 첫 판매)
