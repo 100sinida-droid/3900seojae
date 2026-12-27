@@ -113,6 +113,7 @@
 - [HSK 3급 필수 어휘 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/hsk-3.md)
 - [JLPT N5 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/jlpt-n5.md)
 - [AI 수익화 판매 공식 7선 치트시트 (2탄 공개 요약)](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/ai-money-sales-formula-7.md)
+- [AI 도서 등록 기준 치트시트 — 이페이지·작가와·Amazon KDP 실측 (2026-12-27)](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/ai-publishing-limits-2026.md)
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
 ## 판매처

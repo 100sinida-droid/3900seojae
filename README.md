@@ -1,4 +1,4 @@
-# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 7종
+# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 8종
 
 > **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 실전 AI 수익화 시리즈 2권(각 29,000원)을 포함한 63장을 한 곳에 모은 온라인 서재입니다.
 > 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 지은이 신남호 · 기준일 2026-12-27
@@ -19,9 +19,9 @@
 
 ---
 
-## 무료 치트시트 (시험장 1장 요약 + AI 수익화 판매 공식 7선 · 2026-12-26 기준)
+## 무료 치트시트 (시험장 1장 요약 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
 
-| 시험 | 치트시트 | 핵심 수치 |
+| 주제 | 치트시트 | 핵심 수치 |
 |---|---|---|
 | 운전면허 필기 (1·2종 보통) | [CHEATSHEETS/drivers-license.md](CHEATSHEETS/drivers-license.md) | 40문항 40분 · 1종 70점 / 2종 60점 · 문제은행 1,136문항 |
 | 요양보호사 (2027) | [CHEATSHEETS/caregiver-2027.md](CHEATSHEETS/caregiver-2027.md) | 80문항(필기 35 + 실기 45) · 110분 · 필기 21점 / 실기 27점 |
@@ -30,6 +30,7 @@
 | HSK 3급 | [CHEATSHEETS/hsk-3.md](CHEATSHEETS/hsk-3.md) | 70문항 81분 · 합격 180점/300점 · 누적 어휘 1,000단어 |
 | JLPT N5 | [CHEATSHEETS/jlpt-n5.md](CHEATSHEETS/jlpt-n5.md) | 합격선 80점/180점 · 문자 46자 · 어휘 300 · 한자 100 · 문형 24 |
 | **AI 수익화 판매 공식 7선** | [CHEATSHEETS/ai-money-sales-formula-7.md](CHEATSHEETS/ai-money-sales-formula-7.md) | 공개 매출 인증 20건 해부 · 판매 공식 7 · 제목 8공식 · 검증 등급 [검증] 10 / [자기보고] 9 / [회사 발표] 1 |
+| **AI 도서 등록 기준 (실측)** | [CHEATSHEETS/ai-publishing-limits-2026.md](CHEATSHEETS/ai-publishing-limits-2026.md) | 이페이지 0원·인세 50%·‘AI와 저자 협업’ 고지 · 작가와 AI 3단계·원고 50% 고지·교보·리디 제한 · KDP AI 생성물 고지 |
 
 → 전체 목차: [CHEATSHEETS/README.md](CHEATSHEETS/README.md)
 
