@@ -1,4 +1,4 @@
-# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 14종
+# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 16종
 
 > **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 실전 AI 수익화 시리즈 2권(각 29,000원)을 포함한 63장을 한 곳에 모은 온라인 서재입니다.
 > 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 지은이 신남호 · 기준일 2026-12-27
@@ -20,7 +20,7 @@
 
 ---
 
-## 무료 치트시트 14종 (시험장 1장 요약 12종 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
+## 무료 치트시트 16종 (시험장 1장 요약 14종 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
 
 | 주제 | 치트시트 | 핵심 수치 |
 |---|---|---|
@@ -38,6 +38,8 @@
 | 9급 공무원 국어·영어 | [CHEATSHEETS/civil-service-9-korean-english.md](CHEATSHEETS/civil-service-9-korean-english.md) | 2027년 국어·영어·전문 2과목 각 25문항 · 한국사는 한능검 3급 이상 대체 |
 | 대기업 인적성 시간 배분 | [CHEATSHEETS/aptitude-time-strategy.md](CHEATSHEETS/aptitude-time-strategy.md) | GSAT 50문항 60분 · 문항당 평균 72초 · NCS 10영역 34하위능력 |
 | 지게차운전기능사 | [CHEATSHEETS/forklift-license.md](CHEATSHEETS/forklift-license.md) | 필기 60문항 60분 60점 · 실기 작업형 약 4분 60점 · 2025년 실기 합격률 47.9% |
+| 경찰·소방 공무원 | [CHEATSHEETS/police-civil-law-basics.md](CHEATSHEETS/police-civil-law-basics.md) | 경찰 100문항 100분(헌법 20·형사법 40·경찰학 40) · 소방 75문항 75분(각 25) · 소방은 과목 40% + 총점 60% |
+| 정보처리기사 | [CHEATSHEETS/info-processing-eng-core.md](CHEATSHEETS/info-processing-eng-core.md) | 2026년 5과목 100문항 150분 → 2027년 4과목 80문항 120분 · 과목 40점 + 평균 60점 |
 
 → 전체 목차: [CHEATSHEETS/README.md](CHEATSHEETS/README.md)
 

@@ -106,7 +106,7 @@
 - [연금저축·IRP·퇴직연금 첫걸음](https://100sinida-droid.github.io/3900seojae/books/epage-8315.html) — 재테크·생활 · 97쪽 · 3,900원 · 이페이지 검수 중
 - [내 급여 계산법](https://100sinida-droid.github.io/3900seojae/books/bookk-735665.html) — 재테크·생활 · 50쪽 · 8,900원 · 즉시 구매 가능
 
-## 무료 치트시트 (시험장 1장 요약 12종 · 2026-12-27 기준)
+## 무료 치트시트 (시험장 1장 요약 14종 · 2026-12-27 기준)
 - [운전면허 필기시험 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/drivers-license.md)
 - [요양보호사 2027 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/caregiver-2027.md)
 - [삼성 GSAT 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md)
@@ -121,6 +121,8 @@
 - [9급 공무원 국어·영어 치트시트 (2027 개편 반영)](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/civil-service-9-korean-english.md)
 - [대기업 인적성 시간 배분 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/aptitude-time-strategy.md)
 - [지게차운전기능사 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/forklift-license.md)
+- [경찰·소방 공무원 필기 기초 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/police-civil-law-basics.md)
+- [정보처리기사 필기 핵심 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/info-processing-eng-core.md)
 - 무료 요약본 PDF (0원 · A4 8쪽): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf — 공개 사례 20건 원문 URL 24개 요약
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
