@@ -87,11 +87,11 @@ h1.art-title{font-family:var(--serif);font-weight:900;font-size:clamp(33px,5.6vw
 .dek{font-family:var(--serif);font-weight:600;font-size:clamp(18px,2.3vw,22px);line-height:1.62;color:var(--soft);margin:0 0 22px;letter-spacing:-.02em}
 .byline{font-size:12.5px;color:var(--muted);border-top:1px solid var(--black);border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:500}
 .byline b{color:var(--black);font-weight:700}
-.numstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--black)}
-.numstrip .n{padding:22px 18px 20px;border-right:1px solid var(--line)}
+.numstrip{display:grid;grid-template-columns:1.16fr 1fr 1.04fr;border-bottom:1px solid var(--black)}
+.numstrip .n{padding:22px 16px 20px;border-right:1px solid var(--line)}
 .numstrip .n:first-child{padding-left:0}
 .numstrip .n:last-child{border-right:none}
-.numstrip .v{font-weight:900;font-size:clamp(21px,3.2vw,32px);letter-spacing:-.03em;line-height:1.15;margin:0 0 6px;color:var(--black)}
+.numstrip .v{font-weight:900;font-size:clamp(19px,2.4vw,26px);letter-spacing:-.03em;line-height:1.2;margin:0 0 6px;color:var(--black);white-space:nowrap}
 .numstrip .v em{font-style:normal;color:var(--red)}
 .numstrip .l{font-size:12.5px;color:var(--muted);margin:0;line-height:1.5}
 .srcnote{font-size:12.5px;color:var(--muted);margin:14px 0 0;line-height:1.65}
@@ -118,6 +118,7 @@ table.nums td b.red{color:var(--red)}
 /* structure blocks */
 .parts{display:grid;gap:0;border-top:1px solid var(--black);margin:10px 0 24px}
 .part{border-bottom:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:74px minmax(0,1fr);gap:6px 18px}
+.part:last-child{border-bottom:none}
 .part .pno{font-family:var(--num);font-weight:900;font-size:34px;line-height:1;color:var(--red);letter-spacing:-.04em}
 .part h3{margin:0 0 8px;font-weight:900;font-size:21px;letter-spacing:-.03em;line-height:1.35}
 .part p{margin:0 0 10px;font-size:16px;line-height:1.8}
@@ -186,6 +187,7 @@ footer{background:var(--black);color:#9A9AA3;padding:30px 0 40px;font-size:12.5p
   .numstrip{grid-template-columns:1fr}
   .numstrip .n{border-right:none;border-bottom:1px solid var(--line);padding:16px 0}
   .numstrip .n:last-child{border-bottom:none}
+  .numstrip .v{font-size:25px;white-space:normal}
   .art p{font-size:16.5px}
   .part{grid-template-columns:1fr}
   .part .pno{font-size:26px}
@@ -388,7 +390,7 @@ footer{background:var(--black);color:#9A9AA3;padding:30px 0 40px;font-size:12.5p
     </section>
 
     <div class="botshare">
-      <p>이 글이 도움이 됐다면, 링크 그대로 공유해 주세요.</p>
+      <p>이 링크는 무료로 친구·단톡방에 공유해도 막히지 않습니다. 도움이 됐다면 그대로 공유해 주세요.</p>
       <p class="urlline" id="urlText">free-case-yoonjadong</p>
       <div class="share-btns">
         <button class="btn btn-main" id="shareBottom" type="button">이 글 공유하기</button>

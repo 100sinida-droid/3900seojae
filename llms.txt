@@ -126,6 +126,11 @@
 - 무료 요약본 PDF (0원 · A4 8쪽): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf — 공개 사례 20건 원문 URL 24개 요약
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
+## 무료 인터랙티브 콘텐츠 (2026-12-28)
+- [내 AI 수익화 유형 진단](https://100sinida-droid.github.io/3900seojae/interactive/ai-type-quiz.html) — 1분·5문항, 4유형(단기 실행·전자책 / 패키지·고단가 / 반복·자동화·템플릿 / 시리즈·팬덤) + 유형별 검증 사례 2건. 무료·로그인·이메일 없음
+- [30초 어학·자격증 실력 체크](https://100sinida-droid.github.io/3900seojae/interactive/exam-check.html) — TOEIC 어휘·문법 / JLPT / HSK / 경찰·소방 / 정보처리기사(2027 개정 4과목 80문항 120분) 5문항 → 틀린 포인트 + 3,900원 교재·무료 치트시트 연결
+- [무료 1편 전체 공개: 윤자동(K-01)](https://100sinida-droid.github.io/3900seojae/interactive/free-case-yoonjadong.html) — 6일 만에 2,873만 8,000원·정산 예정 27,315,473원, 구조 해부 3 + 오늘 체크 3. 결제 없음·친구 공유용
+
 ## 판매처
 - 이페이지(독점): https://100sinida-droid.github.io/3900seojae/#platforms — 45권 검수 중, 신청번호 #8296~#8354
 - 크티(CTEE): https://ctee.kr/item/store/137540 외 9건 — 3,900원 8권 + 실전 AI 수익화 시리즈 2권(1탄 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』 #137017 · 2탄 『AI로 3억 번 사람은 어떻게 팔았나』 #141588, 각 29,000원)
