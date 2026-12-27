@@ -28,7 +28,7 @@
 | 요양보호사 (2027) | [CHEATSHEETS/caregiver-2027.md](CHEATSHEETS/caregiver-2027.md) | 80문항(필기 35 + 실기 45) · 110분 · 필기 21점 / 실기 27점 |
 | 삼성 GSAT | [CHEATSHEETS/samsung-gsat.md](CHEATSHEETS/samsung-gsat.md) | 수리논리 20문항 30분 + 추리 30문항 30분 = 50문항 60분 |
 | TOEIC 700 | [CHEATSHEETS/toeic-700.md](CHEATSHEETS/toeic-700.md) | L&R 200문항 120분 · 총점 990점 · 700점대 449단어 |
-| HSK 3급 | [CHEATSHEETS/hsk-3.md](CHEATSHEETS/hsk-3.md) | 70문항 81분 · 합격 180점/300점 · 누적 어휘 1,000단어 |
+| HSK 3급 | [CHEATSHEETS/hsk-3.md](CHEATSHEETS/hsk-3.md) | 70문항 78분 · 합격 180점/300점 · 누적 어휘 1,000단어 |
 | JLPT N5 | [CHEATSHEETS/jlpt-n5.md](CHEATSHEETS/jlpt-n5.md) | 합격선 80점/180점 · 문자 46자 · 어휘 300 · 한자 100 · 문형 24 |
 | **AI 수익화 판매 공식 7선** | [CHEATSHEETS/ai-money-sales-formula-7.md](CHEATSHEETS/ai-money-sales-formula-7.md) | 공개 매출 인증 20건 해부 · 판매 공식 7 · 제목 8공식 · 검증 등급 [검증] 10 / [자기보고] 9 / [회사 발표] 1 |
 | **AI 도서 등록 기준 (실측)** | [CHEATSHEETS/ai-publishing-limits-2026.md](CHEATSHEETS/ai-publishing-limits-2026.md) | 이페이지 0원·인세 50%·‘AI와 저자 협업’ 고지 · 작가와 AI 3단계·원고 50% 고지·교보·리디 제한 · KDP AI 생성물 고지 |
