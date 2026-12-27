@@ -1,4 +1,4 @@
-# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 8종
+# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 14종
 
 > **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 실전 AI 수익화 시리즈 2권(각 29,000원)을 포함한 63장을 한 곳에 모은 온라인 서재입니다.
 > 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 지은이 신남호 · 기준일 2026-12-27
@@ -20,7 +20,7 @@
 
 ---
 
-## 무료 치트시트 (시험장 1장 요약 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
+## 무료 치트시트 14종 (시험장 1장 요약 12종 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
 
 | 주제 | 치트시트 | 핵심 수치 |
 |---|---|---|
@@ -32,6 +32,12 @@
 | JLPT N5 | [CHEATSHEETS/jlpt-n5.md](CHEATSHEETS/jlpt-n5.md) | 합격선 80점/180점 · 문자 46자 · 어휘 300 · 한자 100 · 문형 24 |
 | **AI 수익화 판매 공식 7선** | [CHEATSHEETS/ai-money-sales-formula-7.md](CHEATSHEETS/ai-money-sales-formula-7.md) | 공개 매출 인증 20건 해부 · 판매 공식 7 · 제목 8공식 · 검증 등급 [검증] 10 / [자기보고] 9 / [회사 발표] 1 |
 | **AI 도서 등록 기준 (실측)** | [CHEATSHEETS/ai-publishing-limits-2026.md](CHEATSHEETS/ai-publishing-limits-2026.md) | 이페이지 0원·인세 50%·‘AI와 저자 협업’ 고지 · 작가와 AI 3단계·원고 50% 고지·교보·리디 제한 · KDP AI 생성물 고지 |
+| TOEIC Part 5·6 | [CHEATSHEETS/toeic-part56-formula.md](CHEATSHEETS/toeic-part56-formula.md) | RC 100문항 75분 = Part 5 30 + Part 6 16 + Part 7 54 · Part 5 공식 10 |
+| JLPT N3·N2 문법 | [CHEATSHEETS/jlpt-grammar-n3-n2.md](CHEATSHEETS/jlpt-grammar-n3-n2.md) | 합격선 N3 95 · N2 90 · 세 영역 각 19점 미만 과락 · 빈출 문형 40선 |
+| HSK 3급 문법 | [CHEATSHEETS/hsk-grammar-3.md](CHEATSHEETS/hsk-grammar-3.md) | 70문항(듣기 30 + 독해 30 + 쓰기 10) · 합격 180점/300점 · 핵심 문법 24 |
+| 9급 공무원 국어·영어 | [CHEATSHEETS/civil-service-9-korean-english.md](CHEATSHEETS/civil-service-9-korean-english.md) | 2027년 국어·영어·전문 2과목 각 25문항 · 한국사는 한능검 3급 이상 대체 |
+| 대기업 인적성 시간 배분 | [CHEATSHEETS/aptitude-time-strategy.md](CHEATSHEETS/aptitude-time-strategy.md) | GSAT 50문항 60분 · 문항당 평균 72초 · NCS 10영역 34하위능력 |
+| 지게차운전기능사 | [CHEATSHEETS/forklift-license.md](CHEATSHEETS/forklift-license.md) | 필기 60문항 60분 60점 · 실기 작업형 약 4분 60점 · 2025년 실기 합격률 47.9% |
 
 → 전체 목차: [CHEATSHEETS/README.md](CHEATSHEETS/README.md)
 
