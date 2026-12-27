@@ -98,6 +98,19 @@ summary::before{content:"Q ";font-family:var(--num);font-weight:900;color:var(--
 footer{background:var(--black);color:#9A9AA3;padding:28px 0 40px;font-size:12px;line-height:1.7}
 footer strong{color:#fff;font-weight:900;font-size:15px}
 @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:22px}.hero .cover{max-width:260px}.facts{grid-template-columns:1fr}.rel{grid-template-columns:repeat(2,1fr)}.top nav{display:none}}
+/* v3.2 리드 마그넷 (무료 요약본 PDF) */
+.lm-cta{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 12px}
+.lm-dl{display:inline-flex;align-items:center;background:#F5C542;color:#0B0B0D;font-weight:900;font-size:15px;padding:14px 20px;border-radius:2px;text-decoration:none;border:1px solid #F5C542}
+.lm-dl:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.lm-alert{display:inline-flex;align-items:center;border:1px solid var(--black);color:var(--ink);font-weight:700;font-size:13.5px;padding:12px 16px;border-radius:2px;text-decoration:none}
+.lm-alert:hover{background:var(--black);color:#fff}
+.lm2{background:var(--off)}
+.lm2-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:start}
+.lm2-trust{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:13px;color:var(--soft)}
+.lm2-trust li{position:relative;padding-left:12px}
+.lm2-trust li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;background:var(--red)}
+.lm2-cmp th{width:38%}
+@media(max-width:820px){.lm2-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page="book" data-book-id="epage-8321">
@@ -106,6 +119,7 @@ footer strong{color:#fff;font-weight:900;font-size:15px}
   <div class="wrap top-in">
     <a class="brand" href="../"><span class="brand-tag">3,900</span><span class="brand-name">삼천구백서재</span></a>
     <nav aria-label="주요 메뉴">
+      
       <a href="../#live">지금 구매 가능</a>
       <a href="../#platforms">판매처</a>
       <a href="../#shelf">전체 63권</a>
@@ -199,12 +213,31 @@ footer strong{color:#fff;font-weight:900;font-size:15px}
     <a href="../" style="color:#fff">허브로 돌아가기</a> · <a href="../sitemap.xml" style="color:#fff">sitemap</a>
   </div>
 </footer>
-<!-- GA4 클릭 이벤트: outbound_store_click (platform · book_id · book_title · placement · page_type) -->
+<!-- GA4 클릭 이벤트: outbound_store_click · lead_magnet_download · alert_signup_click (placement · page_type) -->
 <script>
 (function(){
-  function send(name, params){ if(typeof gtag === 'function') gtag('event', name, params); }
+  function send(name, params){ if(typeof gtag === 'function'){ params.transport_type = 'beacon'; gtag('event', name, params); } }
   document.addEventListener('click', function(ev){
     var el = ev.target;
+    /* v3.2 리드 마그넷: 무료 요약본 다운로드 · 알림 신청 클릭 */
+    var tr = el && el.closest ? el.closest('a[data-track]') : null;
+    if(tr){
+      var track = tr.getAttribute('data-track') || '';
+      var thref = tr.getAttribute('href') || '';
+      var tp = {
+        placement: tr.getAttribute('data-placement') || 'unknown',
+        page_type: document.body.getAttribute('data-page') || 'hub',
+        link_url: thref
+      };
+      var tbid = document.body.getAttribute('data-book-id'); if(tbid) tp.book_id = tbid;
+      if(track === 'lead_magnet_download'){
+        tp.file_name = (thref.split('/').pop() || 'ai-cases-20-summary.pdf').split('?')[0];
+        send('lead_magnet_download', tp);
+      } else if(track === 'alert_signup_click'){
+        send('alert_signup_click', tp);
+      }
+      return;
+    }
     var a = el && el.closest ? el.closest('a.buy, a.plat, a.rx-cta') : null;
     if(!a) return;
     var href = a.getAttribute('href') || '';

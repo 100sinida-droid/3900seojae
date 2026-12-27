@@ -16,6 +16,7 @@
 | 1탄 | **[돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법](https://100sinida-droid.github.io/3900seojae/books/ctee-137017.html)** — 실제 피클·뮤즈 공개 사례 59건 해부 | PDF 95쪽 | **29,000원** | [크티 #137017](https://ctee.kr/item/store/137017) 판매 중(2026-12-26 첫 판매) · 크몽 #981165 심사 중 |
 
 - 1탄+2탄 세트 **49,000원**(개별 68,000원) 안내 · 수익을 보장하지 않습니다 · 사례의 숫자는 각 인물·브랜드가 공개한 과거 기록입니다.
+- 🎁 **무료 요약본 PDF (0원 · A4 8쪽)**: [free/ai-cases-20-summary.pdf](free/ai-cases-20-summary.pdf) — 공개 사례 20건의 핵심 숫자 · 원문 URL 24개 · 한 줄 판매 장치 요약 (2026-12-27 · 허브 최상단 #free-summary · [2탄 도서 페이지](https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html#free-summary))
 
 ---
 

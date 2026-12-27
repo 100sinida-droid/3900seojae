@@ -187,6 +187,40 @@ section[id],article[id]{scroll-margin-top:86px}
 @media(max-width:900px){.prem-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.prem-card{grid-template-columns:104px minmax(0,1fr);gap:14px;padding:16px}.prem-price strong{font-size:24px}}
 
+/* ---------- v3.2 LEAD MAGNET · 무료 요약본 PDF (허브 최상단) ---------- */
+.lm{background:var(--black);color:#fff;padding:28px 0 30px;border-bottom:2px solid #F5C542}
+.lm-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:start}
+.lm-kicker{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.02em;color:#F5C542}
+.lm-h{margin:0 0 10px;font-weight:900;font-size:clamp(22px,2.65vw,32px);line-height:1.24;letter-spacing:-.035em;color:#fff}
+.lm-sub{margin:0 0 12px;font-size:14.5px;line-height:1.65;color:#C7C7CF}
+.lm-sub b{color:#fff;font-weight:800}
+.lm-trust{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.8px;color:#B9B9C3}
+.lm-trust li{display:flex;align-items:center;gap:7px}
+.lm-trust li::before{content:"";width:5px;height:5px;background:#F5C542;flex-shrink:0}
+.lm-trust b{color:#fff;font-weight:800}
+.lm-cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.lm-dl{display:inline-flex;align-items:center;justify-content:center;background:#F5C542;color:#0B0B0D;font-weight:900;font-size:15.5px;padding:14px 22px;border-radius:2px;text-decoration:none;border:1px solid #F5C542;letter-spacing:-.01em}
+.lm-dl:hover{background:#fff;border-color:#fff;color:#0B0B0D}
+.lm-alert{display:inline-flex;align-items:center;justify-content:center;border:1px solid #F5C542;color:#F5C542;font-weight:700;font-size:13.5px;padding:12px 18px;border-radius:2px;text-decoration:none}
+.lm-alert:hover{background:#F5C542;color:#0B0B0D}
+.lm-note{margin:0;font-size:11.5px;color:#8B8B96;line-height:1.55}
+.lm-value{background:var(--black-2);border:1px solid var(--line-dark);padding:16px 16px 14px}
+.lm-value-t{margin:0 0 4px;font-family:var(--num);font-weight:800;font-size:11px;letter-spacing:.12em;color:#F5C542}
+.lm-ladder{list-style:none;margin:0;padding:0}
+.lm-ladder li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line-dark)}
+.lm-ladder li:first-child{border-top:0}
+.lm-step{width:20px;height:20px;border-radius:50%;background:var(--line-dark);color:#fff;font-family:var(--num);font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.lm-ladder li.on .lm-step{background:#F5C542;color:#0B0B0D}
+.lm-ladder b{font-weight:800;font-size:14px;color:#fff}
+.lm-ladder em{font-style:normal;font-family:var(--num);font-weight:900;font-size:16.5px;margin-left:8px;color:#fff}
+.lm-ladder li.on em{color:#F5C542}
+.lm-ladder small{display:block;margin-top:1px;font-size:11.8px;line-height:1.5;color:#9A9AA3}
+.lm-cmp{margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line-dark);font-size:12px;line-height:1.6;color:#B9B9C3}
+.lm-cmp b{color:#F5C542}
+.btn-gold{background:#F5C542;border-color:#F5C542;color:#0B0B0D}
+.btn-gold:hover{background:var(--black);border-color:var(--black);color:#fff}
+@media(max-width:900px){.lm-grid{grid-template-columns:1fr;gap:20px}}
+
 /* ---------- calculator (dark band) ---------- */
 .calc-sub{margin:0 0 22px;font-size:16px;color:#C7C7CF}
 .calc-sub b{color:#fff}
@@ -506,14 +540,45 @@ footer .f-brand{display:flex;gap:10px;align-items:center;margin-bottom:6px}
 
 <main>
 
+  <!-- ======================= LEAD MAGNET · 무료 요약본 PDF 배포 (v3.2) ======================= -->
+  <section id="free-summary" class="lm" aria-label="무료 배포 · 공개 사례 20건 원문 링크 요약본 PDF">
+    <div class="wrap lm-grid">
+      <div class="lm-copy">
+        <p class="lm-kicker"><span aria-hidden="true">🎁</span> 무료 배포 · 0원 · 이메일 없이 바로</p>
+        <h2 class="lm-h">🎁 무료 배포: 실제 수천만~수억 번 공개 사례 20건 원문 링크 요약본 PDF</h2>
+        <p class="lm-sub">AI·전자책·프롬프트로 <b>실제 돈을 번 공개 사례 20건</b>의 핵심 숫자 · 원문 URL · 한 줄 판매 장치를 A4 <b>8쪽</b>에 압축했습니다. 원문 URL <b>24개</b>는 전부 클릭하면 원문으로 이동합니다 — 광고 링크 없음.</p>
+        <ul class="lm-trust">
+          <li>사례 20건 · 원문 URL <b>24개</b> (2026-12-26 전수 재확인)</li>
+          <li>등급 [검증] 10 · [자기보고] 9 · [회사 발표] 1</li>
+          <li>A4 8쪽 PDF · <b>0원</b> · 이메일 입력 없음</li>
+        </ul>
+        <div class="lm-cta">
+          <a class="lm-dl" href="free/ai-cases-20-summary.pdf" target="_blank" rel="noopener" data-track="lead_magnet_download" data-placement="hub_top">무료 요약본 PDF 받기 (0원) →</a>
+          <a class="lm-alert" href="mailto:shinnamho@naver.com?subject=%EC%95%8C%EB%A6%BC%20%EC%8B%A0%EC%B2%AD%20%E2%80%94%20%EB%8B%A4%EC%9D%8C%20%EC%8B%A4%EC%A0%84%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%C2%B7%EC%99%80%EB%94%94%EC%A6%88%20%ED%8E%80%EB%94%A9%20%EC%98%A4%ED%94%88" data-track="alert_signup_click" data-placement="hub_top">다음 고가 실전 리포트 · 와디즈 펀딩 오픈 알림 받기 →</a>
+        </div>
+        <p class="lm-note">알림 신청 버튼을 누르면 메일 앱에 받는 사람(shinnamho@naver.com)과 제목이 자동으로 채워집니다. 보내기 전에 내용을 확인하세요.</p>
+      </div>
+      <aside class="lm-value" aria-label="가격 한눈에">
+        <p class="lm-value-t">가격 한눈에 — 확인된 사실만</p>
+        <ol class="lm-ladder">
+          <li class="on"><span class="lm-step">1</span><div><b>무료 요약본</b><em>0원</em><small>A4 8쪽 · 사례 20건 · 원문 URL 24개</small></div></li>
+          <li><span class="lm-step">2</span><div><b>2탄 풀 리포트</b><em>29,000원</em><small>A4 118쪽 + 부록 7종 · 크티 #141588 · 론칭 72시간 특가(정가 39,000원)</small></div></li>
+          <li><span class="lm-step">3</span><div><b>3,900원 라인업</b><em>3,900원</em><small>200쪽 이하 수험서·어학서 58권 — 시중 19,900~29,900원 대비</small></div></li>
+        </ol>
+        <p class="lm-cmp">시중 AI 전자책 <b>17,000~49,000원</b> · 시중 수험서·어학서 19,900~29,900원. 무료 요약본으로 먼저 확인하고, 필요할 때만 사세요. 시중가는 단순 비교이며 동일 상품 1:1 비교가 아닙니다.</p>
+      </aside>
+    </div>
+  </section>
+
   <!-- ======================= HERO ======================= -->
   <section class="hero" aria-label="삼천구백서재 소개">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="kicker"><span class="dot"></span>전 플랫폼 통합 서재 · 6개 판매처 · 63권 · 2026년 12월</p>
         <h1>시중 교재 <s>29,900원</s>,<br>여기는 <span class="red">3,900원</span>.</h1>
-        <p class="lede">부담 없이 많이 쟁여두세요 — 커피 한 잔보다 싼 <b>3,900원</b>. 시중 교재 <b>한 권 값(19,900~29,900원)이면 여기서는 5~7권</b>. 이페이지 45권 + 크티·Google Play 북·부크크·크몽·Gumroad까지 <b>63권</b>을 한 곳에 모았습니다.</p>
+        <p class="lede">시중 동급 교재는 19,900~29,900원, 시중 AI 전자책은 17,000~49,000원 — 1만~4만 원대가 부담스럽다면, 여기는 <b>3,900원</b>. 커피 한 잔 값이라 부담 없이 사서 볼 수 있습니다. 시중 교재 <b>한 권 값(19,900~29,900원)이면 여기서는 5~7권</b>. 이페이지 45권 + 크티·Google Play 북·부크크·크몽·Gumroad까지 <b>63권</b>을 한 곳에 모았습니다.</p>
         <div class="hero-cta">
+          <a class="btn btn-gold" href="free/ai-cases-20-summary.pdf" target="_blank" rel="noopener" data-track="lead_magnet_download" data-placement="hero">🎁 무료 요약본 PDF 먼저 받기 (0원) →</a>
           <a class="btn btn-dark" href="#live">지금 살 수 있는 13권 보기 →</a>
           <a class="btn btn-line" href="#shelf">전체 63권 목록 →</a>
         </div>
@@ -608,7 +673,7 @@ footer .f-brand{display:flex;gap:10px;align-items:center;margin-bottom:6px}
           </div>
         </article>
       </div>
-      <p class="prem-set">1탄 + 2탄 세트 안내 — <b>49,000원</b>(개별 68,000원) · 크티 상품 페이지 참고 · 디지털 콘텐츠(PDF) · 결제 즉시 다운로드 · 수익을 보장하지 않습니다</p>
+      <p class="prem-set">1탄 + 2탄 세트 안내 — <b>49,000원</b>(개별 68,000원) · 크티 상품 페이지 참고 · 디지털 콘텐츠(PDF) · 결제 즉시 다운로드 · 수익을 보장하지 않습니다 · 결정 전에 <a href="#free-summary" style="font-weight:800">무료 요약본(0원·8쪽) 먼저 받기 →</a></p>
     </div>
   </section>
 
@@ -2742,12 +2807,31 @@ footer .f-brand{display:flex;gap:10px;align-items:center;margin-bottom:6px}
   });
 })();
 </script>
-<!-- GA4 클릭 이벤트: outbound_store_click (platform · book_id · book_title · placement · page_type) -->
+<!-- GA4 클릭 이벤트: outbound_store_click · lead_magnet_download · alert_signup_click (placement · page_type) -->
 <script>
 (function(){
-  function send(name, params){ if(typeof gtag === 'function') gtag('event', name, params); }
+  function send(name, params){ if(typeof gtag === 'function'){ params.transport_type = 'beacon'; gtag('event', name, params); } }
   document.addEventListener('click', function(ev){
     var el = ev.target;
+    /* v3.2 리드 마그넷: 무료 요약본 다운로드 · 알림 신청 클릭 */
+    var tr = el && el.closest ? el.closest('a[data-track]') : null;
+    if(tr){
+      var track = tr.getAttribute('data-track') || '';
+      var thref = tr.getAttribute('href') || '';
+      var tp = {
+        placement: tr.getAttribute('data-placement') || 'unknown',
+        page_type: document.body.getAttribute('data-page') || 'hub',
+        link_url: thref
+      };
+      var tbid = document.body.getAttribute('data-book-id'); if(tbid) tp.book_id = tbid;
+      if(track === 'lead_magnet_download'){
+        tp.file_name = (thref.split('/').pop() || 'ai-cases-20-summary.pdf').split('?')[0];
+        send('lead_magnet_download', tp);
+      } else if(track === 'alert_signup_click'){
+        send('alert_signup_click', tp);
+      }
+      return;
+    }
     var a = el && el.closest ? el.closest('a.buy, a.plat, a.rx-cta') : null;
     if(!a) return;
     var href = a.getAttribute('href') || '';

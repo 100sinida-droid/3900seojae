@@ -15,6 +15,7 @@
 - 2탄 『AI로 3억 번 사람은 어떻게 팔았나』 — 크몽 누적 3억 · 와디즈 펀딩 2억 6,118만 원 · 6일 만에 2,873만 원, 공개 매출 인증 20건 해부. A4 118쪽 PDF + 부록 7종 ZIP(사례 DB XLSX·원문 출처 URL 목록·가격·제목 계산기 HTML·프롬프트 30선·판매 문구 템플릿 8종·30일 캘린더·플랫폼 정책표). 판매: 크티 https://ctee.kr/item/store/141588 29,000원(론칭 72시간 특가) · 크몽 3단 패키지 29,000/34,000/39,000원(#997273) 심사 중 · 상세: https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html
 - 1탄 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』 — 실제 피클·뮤즈 공개 사례 59건 해부 · PDF 95쪽. 판매: 크티 https://ctee.kr/item/store/137017 29,000원(2026-12-26 첫 판매) · 크몽 #981165 심사 중 · 상세: https://100sinida-droid.github.io/3900seojae/books/ctee-137017.html
 - 1탄+2탄 세트 49,000원(개별 68,000원) 안내 · 수익을 보장하지 않음 · 사례의 숫자는 각 인물·브랜드가 공개한 과거 기록
+- 무료 요약본 PDF (0원 · A4 8쪽): 실제 수천만~수억 번 공개 사례 20건의 핵심 숫자·원문 URL 24개·한 줄 판매 장치 — https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf · 허브 최상단 #free-summary · 도서 페이지 books/ai-money-vol2.html#free-summary
 
 ## 가격 정책 · 시중가 비교 근거
 - 취소선 가격 19,900~29,900원은 2026-12-26 교보문고·북프라이스 등에서 확인한 시중 동급 수험서·어학서의 판매가 범위이며, 삼천구백서재의 정가가 아니다(해당 가격에 판매한 적 없음).
@@ -114,6 +115,7 @@
 - [JLPT N5 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/jlpt-n5.md)
 - [AI 수익화 판매 공식 7선 치트시트 (2탄 공개 요약)](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/ai-money-sales-formula-7.md)
 - [AI 도서 등록 기준 치트시트 — 이페이지·작가와·Amazon KDP 실측 (2026-12-27)](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/ai-publishing-limits-2026.md)
+- 무료 요약본 PDF (0원 · A4 8쪽): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf — 공개 사례 20건 원문 URL 24개 요약
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
 ## 판매처
