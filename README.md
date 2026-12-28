@@ -1,7 +1,7 @@
-# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 16종
+# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 16종 · 생활·공공·정책 정보 가이드
 
 > **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 실전 AI 수익화 시리즈 2권(각 29,000원)을 포함한 63장을 한 곳에 모은 온라인 서재입니다.
-> 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 지은이 신남호 · 기준일 2026-12-27
+> 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 기준일 2026-12-28
 
 **태그:** #수험서 #전자책 #3,900원 #토익 #오픽 #토익스피킹 #JLPT #HSK #인적성 #삼성GSAT #NCS #공무원 #공기업 #자격증 #운전면허 #요양보호사 #정보처리기사 #컴퓨터활용능력 #치트시트 #AI활용 #AI수익화 #전자책판매
 `ebook` `study-guide` `exam-prep` `korean` `toeic` `opic` `toeicspeaking` `jlpt` `hsk` `gsat` `ncs` `civil-service` `certification` `driver-license` `caregiver` `ai-tools` `cheatsheet` `ai-monetization`
@@ -13,7 +13,7 @@
 | # | 도서 | 구성 | 가격 | 판매처 |
 |---|---|---|---|---|
 | 2탄 | **[AI로 3억 번 사람은 어떻게 팔았나](https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html)** — 크몽 누적 3억 · 와디즈 펀딩 2억 6,118만 원 · 6일 만에 2,873만 원, 공개 매출 인증 20건 해부 | **A4 118쪽 PDF + 부록 7종 ZIP** (사례 DB XLSX · 원문 출처 URL 목록 · 가격·제목 계산기 HTML · 프롬프트 30선 · 판매 문구 템플릿 8종 · 30일 캘린더 · 플랫폼 정책표) | **29,000원** (정가 39,000원 · 출시 72시간 론칭 특가, 2026-12-29 23:59까지) | [크티 #141588](https://ctee.kr/item/store/141588) 판매 중 · 크몽 #997273 3단 패키지(29,000 / 34,000 / 39,000원) 심사 중 |
-| 1탄 | **[돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법](https://100sinida-droid.github.io/3900seojae/books/ctee-137017.html)** — 실제 피클·뮤즈 공개 사례 59건 해부 | PDF 95쪽 | **29,000원** | [크티 #137017](https://ctee.kr/item/store/137017) 판매 중(2026-12-26 출시 · 크티 판매 중) · 크몽 #981165 심사 중 |
+| 1탄 | **[돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법](https://100sinida-droid.github.io/3900seojae/books/ctee-137017.html)** — 실제 피클·뮤즈 공개 사례 59건 해부 | PDF 95쪽 | **29,000원** | [크티 #137017](https://ctee.kr/item/store/137017) 판매 중(2026-12-26 출시) · [크몽 #981165](https://kmong.com/gig/981165) 판매 중(2026-12-28 승인) |
 
 - 1탄+2탄 세트 **49,000원**(개별 68,000원) 안내 · 수익을 보장하지 않습니다 · 사례의 숫자는 각 인물·브랜드가 공개한 과거 기록입니다.
 - 🎁 **무료 요약본 PDF (0원 · A4 8쪽)**: [free/ai-cases-20-summary.pdf](free/ai-cases-20-summary.pdf) — 공개 사례 20건의 핵심 숫자 · 원문 URL 24개 · 한 줄 판매 장치 요약 (2026-12-27 · 허브 최상단 #free-summary · [2탄 도서 페이지](https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html#free-summary))
@@ -45,6 +45,16 @@
 
 ---
 
+## 생활·공공·정책 정보 가이드 (2026-12-28 신설)
+
+| 가이드 | 핵심 내용 | 공식 출처 · 확인일 |
+|---|---|---|
+| **[2027년 두루누리 사회보험료 지원사업 & 고용·산재보험 핵심 정리](guides/durunuri-social-insurance-2027.html)** | 10명 미만 사업장 · 월평균보수 270만 원 미만 신규가입 근로자와 사업주 · 2027년 1월 연금보험료 지원율 80%→60% · 월 최대 138,000원 · 신청 방법 · FAQ 9문항 | 국민연금공단 공지(2026-12-22) · insurancesupport.or.kr · 4insure.or.kr · 2026-12-28 확인 |
+
+→ 가이드 목록: [guides/index.html](guides/index.html)
+
+---
+
 ## 서재 한눈에
 
 | 구분 | 권수 | 가격 | 상태 |
@@ -53,7 +63,7 @@
 | 크티(CTEE) | 10권 | 3,900원 8권 + 29,000원 2권(실전 AI 수익화 시리즈) | 즉시 구매 |
 | Google Play 북 | 13권 | ₩3,900 | 게시 완료 · 계정 검토 중 |
 | 부크크 | 1권 | 8,900원 | 판매 중 |
-| 크몽 | 1권 | 10,000원 | 판매 중 (AI 수익화 1·2탄 심사 중) |
+| 크몽 | 2권 | 10,000원 · 29,000원 | 판매 중 (2탄 3단 패키지 #997273 심사 중) |
 | Gumroad | 1종 | US$9.99 | 판매 중 |
 | **합계 카드** | **63장** | — | 3,900원 시리즈 58권 + 별매·프리미엄 5종 |
 
@@ -80,6 +90,7 @@
 ## 바로가기
 
 - 허브(63권 카탈로그): https://100sinida-droid.github.io/3900seojae/
+- 생활·공공·정책 정보 가이드: https://100sinida-droid.github.io/3900seojae/guides/index.html · 두루누리 2027 가이드: https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html
 - 2탄 도서 페이지: https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html
 - 전체 도서 개별 페이지: https://100sinida-droid.github.io/3900seojae/sitemap.xml
 - AI 크롤러용 요약: https://100sinida-droid.github.io/3900seojae/llms.txt · https://100sinida-droid.github.io/3900seojae/llms-full.txt
@@ -94,4 +105,4 @@
 
 이런 저렴한 책들(3,900원)도 있으니 주머니 가벼우시거나 흥미 있으신 분들은 한번 체크해 보세요~
 → https://100sinida-droid.github.io/3900seojae/
-※ 전자책 제작자(삼천구백서재·신남호)가 직접 쓴 홍보 글입니다. (비공식 대비서 · 합격을 보장하지 않습니다)
+※ 삼천구백서재가 직접 쓴 홍보 글입니다. (비공식 대비서 · 합격을 보장하지 않습니다)
