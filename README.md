@@ -1,7 +1,7 @@
-# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (63권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 16종 · 생활·공공·정책 정보 가이드
+# 삼천구백서재 — 3,900원 수험서·어학서 전자책 (64권) · 실전 AI 수익화 시리즈 29,000원 · 무료 치트시트 18종 · 생활·공공·정책 정보 가이드
 
-> **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 실전 AI 수익화 시리즈 2권(각 29,000원)을 포함한 63장을 한 곳에 모은 온라인 서재입니다.
-> 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 기준일 2026-12-28
+> **시중 동급 교재 19,900~29,900원 대비 3,900원.** 수험서·어학서 전자책 58권 + 별매·프리미엄 6종(실전 AI 수익화 시리즈 2권 포함)까지 64장을 한 곳에 모은 온라인 서재입니다.
+> 라이브 허브: **https://100sinida-droid.github.io/3900seojae/** · 기준일 2026-12-30
 
 **태그:** #수험서 #전자책 #3,900원 #토익 #오픽 #토익스피킹 #JLPT #HSK #인적성 #삼성GSAT #NCS #공무원 #공기업 #자격증 #운전면허 #요양보호사 #정보처리기사 #컴퓨터활용능력 #치트시트 #AI활용 #AI수익화 #전자책판매
 `ebook` `study-guide` `exam-prep` `korean` `toeic` `opic` `toeicspeaking` `jlpt` `hsk` `gsat` `ncs` `civil-service` `certification` `driver-license` `caregiver` `ai-tools` `cheatsheet` `ai-monetization`
@@ -20,7 +20,7 @@
 
 ---
 
-## 무료 치트시트 16종 (시험장 1장 요약 14종 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-27 기준)
+## 무료 치트시트 18종 (시험장 1장 요약 15종 + 와디즈 공개 수치 1종 + AI 수익화 판매 공식 7선 + AI 도서 등록 기준 · 2026-12-29 기준)
 
 | 주제 | 치트시트 | 핵심 수치 |
 |---|---|---|
@@ -40,6 +40,8 @@
 | 지게차운전기능사 | [CHEATSHEETS/forklift-license.md](CHEATSHEETS/forklift-license.md) | 필기 60문항 60분 60점 · 실기 작업형 약 4분 60점 · 2025년 실기 합격률 47.9% |
 | 경찰·소방 공무원 | [CHEATSHEETS/police-civil-law-basics.md](CHEATSHEETS/police-civil-law-basics.md) | 경찰 100문항 100분(헌법 20·형사법 40·경찰학 40) · 소방 75문항 75분(각 25) · 소방은 과목 40% + 총점 60% |
 | 정보처리기사 | [CHEATSHEETS/info-processing-eng-core.md](CHEATSHEETS/info-processing-eng-core.md) | 2026년 5과목 100문항 150분 → 2027년 4과목 80문항 120분 · 과목 40점 + 평균 60점 |
+| 와디즈 「오픈 18분 1억 원」 공개 수치 | [CHEATSHEETS/wadiz-1eok-public-numbers-2026.md](CHEATSHEETS/wadiz-1eok-public-numbers-2026.md) | 오픈 18분 1억 · 알림신청 11,096명(17일) · 모집액 2억 6,118만 원 · 요금제 12%+3%+99,000원(VAT 별도) |
+| 오픽 IM2 3문장 구조 | [CHEATSHEETS/opic-im2-3sentences.md](CHEATSHEETS/opic-im2-3sentences.md) | 12~15문항 40분 · 등급 9단계(NL~AL) · 오프닝→경험→마무리 3문장 · 응시료 84,000원 |
 
 → 전체 목차: [CHEATSHEETS/README.md](CHEATSHEETS/README.md)
 
@@ -62,10 +64,10 @@
 | 이페이지 (독점) | 45권 | 3,900원 | 원고 검수 대기 |
 | 크티(CTEE) | 10권 | 3,900원 8권 + 29,000원 2권(실전 AI 수익화 시리즈) | 즉시 구매 |
 | Google Play 북 | 13권 | ₩3,900 | 게시 완료 · 계정 검토 중 |
-| 부크크 | 1권 | 8,900원 | 판매 중 |
+| 부크크 | 3권 | 8,900원 · 3,900원 · 3,900원 | 판매 중 (오픽 IM3 #745338 심사 요청 · IH·AL #745339~745340 초안) |
 | 크몽 | 2권 | 10,000원 · 29,000원 | 판매 중 (2탄 3단 패키지 #997273 심사 중) |
 | Gumroad | 1종 | US$9.99 | 판매 중 |
-| **합계 카드** | **63장** | — | 3,900원 시리즈 58권 + 별매·프리미엄 5종 |
+| **합계 카드** | **64장** | — | 3,900원 시리즈 58권 + 별매·프리미엄 6종 |
 
 ### 분야별
 - **영어 13권** — TOEIC 600·700·800·850·900+ 필수 어휘, 오픽 IM2·IM3·IH·AL, 토익스피킹 4권
@@ -76,7 +78,7 @@
 - **공기업 3권** — 직업기초능력평가(NCS) 1~3권
 - **자격증 6권** — 컴퓨터활용능력 2급, 한국실용글쓰기, 정보처리기사, 지게차, 요양보호사, 운전면허
 - **IT·AI 7권** — 클로드 코드 입문·실전, AI 3대장 실무 치트키, AI 프롬프트 어휘 사전, AI 비서 수익화(1탄), AI로 3억 번 사람은 어떻게 팔았나(2탄), 무료 AI 44곳
-- **재테크·생활 3권** — 부동산 첫걸음, 연금저축·IRP·퇴직연금, 내 급여 계산법
+- **재테크·생활 4권** — 부동산 첫걸음, 연금저축·IRP·퇴직연금, 내 급여 계산법, 합법적으로 나가는 세금 막을 수 있는 15가지 수법
 
 ---
 
@@ -89,7 +91,7 @@
 
 ## 바로가기
 
-- 허브(63권 카탈로그): https://100sinida-droid.github.io/3900seojae/
+- 허브(64권 카탈로그): https://100sinida-droid.github.io/3900seojae/
 - 생활·공공·정책 정보 가이드: https://100sinida-droid.github.io/3900seojae/guides/index.html · 두루누리 2027 가이드: https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html
 - 2탄 도서 페이지: https://100sinida-droid.github.io/3900seojae/books/ai-money-vol2.html
 - 전체 도서 개별 페이지: https://100sinida-droid.github.io/3900seojae/sitemap.xml
