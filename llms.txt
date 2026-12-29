@@ -249,6 +249,7 @@
 - 전체 63권 개별 페이지: https://100sinida-droid.github.io/3900seojae/sitemap.xml
 - 전체 상세 목록(목차·FAQ 포함): https://100sinida-droid.github.io/3900seojae/llms-full.txt
 - 무료 치트시트 목차 (16종): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
+- 와디즈 펀딩 공개 수치 무료 가이드 (2026-12-29): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/wadiz-1eok-public-numbers-2026.md
 - 무료 도구 3종: https://100sinida-droid.github.io/3900seojae/interactive/ai-type-quiz.html · https://100sinida-droid.github.io/3900seojae/interactive/exam-check.html · https://100sinida-droid.github.io/3900seojae/interactive/free-case-yoonjadong.html
 - 생활·공공·정책 정보 가이드: https://100sinida-droid.github.io/3900seojae/guides/index.html · https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html
 - 로봇: https://100sinida-droid.github.io/3900seojae/robots.txt
