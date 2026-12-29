@@ -1,7 +1,7 @@
 # 삼천구백서재 전체 상세 데이터 (llms-full.txt) — 63권 · 기준일 2026-12-27
 
 > 허브: https://100sinida-droid.github.io/3900seojae/ · llms.txt: https://100sinida-droid.github.io/3900seojae/llms.txt · sitemap: https://100sinida-droid.github.io/3900seojae/sitemap.xml
-> 이페이지 45권 · 크티 10권 · Google Play 북 13권 · 부크크 1권 · 크몽 2권 · Gumroad 1종 · 즉시 구매 가능 14권
+> 이페이지 45권 · 크티 10권 · Google Play 북 13권 · 부크크 3권 · 크몽 2권 · Gumroad 1종 · 즉시 구매 가능 14권
 
 ## 가격 비교 근거 (정량)
 | 항목 | 값 |
@@ -1682,7 +1682,7 @@ HSK 3.0 기준 HSK 3급은 70문항·78분(듣기 30문항 약 23분 + 답안지
 - [2027년 두루누리 사회보험료 지원사업 & 고용·산재보험 핵심 정리](https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html) — 10명 미만 사업장·월평균보수 270만 원 미만 신규가입 근로자와 사업주 · 2027년 1월 연금보험료 지원율 80%→60%·월 최대 138,000원 · 신청 방법·FAQ (출처: 국민연금공단 공지 2026-12-22 등 · 확인일 2026-12-28)
 - 2027년 두루누리 핵심 수치: 연금보험료 지원율 80%(2026)→60%(2027.1) · 월 최대 174,800원→138,000원(사용자부담금·근로자기여금 각 87,400원→69,000원) · 국민연금 기준소득월액 270만 원 미만 · 근로자 10명 미만 사업장 · 근로자별 최대 36개월 · 제외: 재산 과세표준 6억 원 이상 또는 종합소득 4,300만 원 이상 · 신청: 4대사회보험 정보연계센터(4insure.or.kr)·국민연금 EDI(edi.nps.or.kr)·근로복지공단/국민연금공단 지사 · 출처: 국민연금공단 공지 2026-12-22, insurancesupport.or.kr, 4insure.or.kr (확인일 2026-12-28)
 
-## 무료 치트시트 (16종 · 2026-12-27 기준)
+## 무료 치트시트 (18종 · 2026-12-29 기준)
 - [운전면허 필기시험 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/drivers-license.md) — 40문항 40분 · 1종 70점 / 2종 60점 · 숫자·벌점·안전표지 1장
 - [요양보호사 2027 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/caregiver-2027.md) — 80문항 110분 · 필기 35 + 실기 45 · 합격선 21/27
 - [삼성 GSAT 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md) — 수리논리 20문항 30분 + 추리 30문항 30분 = 50문항 60분
@@ -1699,11 +1699,12 @@ HSK 3.0 기준 HSK 3급은 70문항·78분(듣기 30문항 약 23분 + 답안지
 - [지게차운전기능사 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/forklift-license.md) — 필기 60문항 60분 · 실기 약 4분 · 합격률 73.6% / 47.9%
 - [경찰·소방 공무원 필기 기초 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/police-civil-law-basics.md) — 경찰 100문항 100분 · 소방 75문항 75분 · 과락 40%
 - [정보처리기사 필기 핵심 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/info-processing-eng-core.md) — 2026년 5과목 100문항 150분 → 2027년 4과목 80문항 120분
+- [와디즈 「오픈 18분 1억 원」 공개 수치 읽기](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/wadiz-1eok-public-numbers-2026.md) — 오픈 18분 1억 · 알림신청 11,096명(17일) · 모집액 2억 6,118만 원 · 요금제 12%+3%+99,000원(VAT 별도)
+- [오픽 IM2 3문장 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/opic-im2-3sentences.md) — 12~15문항 40분 · 등급 9단계 · 오프닝→경험→마무리 3문장
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
 ## 심사·제출 대기
-- 부크크 742121 · 합법적으로 나가는 세금 막을 수 있는 15가지 수법 · 3,900원 · 심사 중 (ISBN 979-11-12-42250-7) · 2026-12-24 판권지 수정 회신
-- 부크크 745337~745340 · 오픽 4권 (IM2·IM3·IH·AL) 부크크 초안 · 3,900원 · 임시서재 초안 — 부크크 월 5권 한도로 2027년 1월 제출 대기
+- 부크크 745338 · 745339 · 745340 · 오픽 IM3 · IH · AL (부크크) · 3,900원 · IM3 #745338은 2026-12-29 심사 요청(영업일 2~3일) · IH·AL은 임시서재 초안(2027년 1월 제출 대기)
 - 부크크 — · JLPT v1 5권 · 토익스피킹 v1 4권 (부크크) · 3,900원 · 부크크 동시 심사 1권·월 5권 한도로 2027년 1월 제출 대기
 
 ## 면책 (전체)

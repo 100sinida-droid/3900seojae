@@ -1,10 +1,10 @@
 # 삼천구백서재 — 3,900원 수험서·어학서 전자책 (전 플랫폼 통합 63권)
 
-> 시중 동급 수험서·어학서 19,900~29,900원을 한 권 3,900원에 내는 전자책 브랜드. 이페이지 45권(검수 중) + 크티 10권 + Google Play 북 13권 + 부크크 1권 + 크몽 2권 + Gumroad 1종 = 63권을 한 곳에 모았다. 기준일 2026-12-28 (KST).
+> 시중 동급 수험서·어학서 19,900~29,900원을 한 권 3,900원에 내는 전자책 브랜드. 이페이지 45권(검수 중) + 크티 10권 + Google Play 북 13권 + 부크크 3권 + 크몽 2권 + Gumroad 1종 = 63권을 한 곳에 모았다. 기준일 2026-12-28 (KST).
 
 ## 핵심 사실
 - 전 플랫폼 63권: 3,900원 시리즈 58권(이페이지 45 + 크티·Google Play 북 비독점 13) + 별매·프리미엄 5종
-- 지금 바로 구매 가능 14권: 크티 10권(3,900원 8 + 29,000원 2 · 실전 AI 수익화 시리즈) · 부크크 1권(8,900원) · 크몽 2권(10,000원·29,000원) · Gumroad 1종(US$9.99)
+- 지금 바로 구매 가능 14권: 크티 10권(3,900원 8 + 29,000원 2 · 실전 AI 수익화 시리즈) · 부크크 3권(내 급여 계산법 8,900원 · 세금 15가지 수법 3,900원 · 오픽 IM2 3,900원) · 크몽 2권(10,000원·29,000원) · Gumroad 1종(US$9.99)
 - Google Play 북 13권: 전부 ₩3,900 · 비독점 · 전 세계 66개국 · 게시 완료(계정 1차 정책 검토 대기, 공개 URL은 검토 후 열림). GGKEY 13개
 - 이페이지 45권: 3,900원 · 독점 · 원고 검수 대기(신청번호 #8296~#8354, 결제 0원). 공개 구매 링크 없음
 - 분야: 영어 13권, 일본어 12권, 중국어 6권, 대기업 인적성 7권, 공무원 6권, 공기업 3권, 자격증 6권, IT·AI 7권, 재테크·생활 3권
@@ -106,7 +106,7 @@
 - [연금저축·IRP·퇴직연금 첫걸음](https://100sinida-droid.github.io/3900seojae/books/epage-8315.html) — 재테크·생활 · 97쪽 · 3,900원 · 이페이지 검수 중
 - [내 급여 계산법](https://100sinida-droid.github.io/3900seojae/books/bookk-735665.html) — 재테크·생활 · 50쪽 · 8,900원 · 즉시 구매 가능
 
-## 무료 치트시트 (시험장 1장 요약 16종 · 2026-12-27 기준)
+## 무료 치트시트 (시험장 1장 요약 18종 · 2026-12-29 기준)
 - [운전면허 필기시험 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/drivers-license.md) — 40문항 40분 · 1종 70점 / 2종 60점 · 숫자·벌점·안전표지 1장
 - [요양보호사 2027 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/caregiver-2027.md) — 80문항 110분 · 필기 35 + 실기 45 · 합격선 21/27
 - [삼성 GSAT 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md) — 수리논리 20문항 30분 + 추리 30문항 30분 = 50문항 60분
@@ -123,6 +123,8 @@
 - [지게차운전기능사 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/forklift-license.md) — 필기 60문항 60분 · 실기 약 4분 · 합격률 73.6% / 47.9%
 - [경찰·소방 공무원 필기 기초 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/police-civil-law-basics.md) — 경찰 100문항 100분 · 소방 75문항 75분 · 과락 40%
 - [정보처리기사 필기 핵심 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/info-processing-eng-core.md) — 2026년 5과목 100문항 150분 → 2027년 4과목 80문항 120분
+- [와디즈 「오픈 18분 1억 원」 공개 수치 읽기](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/wadiz-1eok-public-numbers-2026.md) — 오픈 18분 1억 · 알림신청 11,096명(17일) · 모집액 2억 6,118만 원 · 요금제 12%+3%+99,000원(VAT 별도)
+- [오픽 IM2 3문장 치트시트](https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/opic-im2-3sentences.md) — 12~15문항 40분 · 등급 9단계 · 오프닝→경험→마무리 3문장
 - 무료 요약본 PDF (0원 · A4 8쪽): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf — 공개 사례 20건 원문 URL 24개 요약
 - 전체 치트시트 목차: https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 
@@ -143,7 +145,7 @@
 - 이페이지(독점): https://100sinida-droid.github.io/3900seojae/#platforms — 45권 검수 중, 신청번호 #8296~#8354
 - 크티(CTEE): https://ctee.kr/item/store/137540 외 9건 — 3,900원 8권 + 실전 AI 수익화 시리즈 2권(1탄 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』 #137017 · 2탄 『AI로 3억 번 사람은 어떻게 팔았나』 #141588, 각 29,000원)
 - Google Play 북: 13권 (₩3,900 · 비독점 · 66개국) — GGKEY 13개, 계정 1차 정책 검토 후 공개
-- 부크크: https://bookk.co.kr/bookStore/6b23b49d001bb08ef75ce51f — 『내 급여 계산법』 8,900원 판매 중, #742121 심사 중
+- 부크크: https://bookk.co.kr/bookStore/6b23b49d001bb08ef75ce51f — 『내 급여 계산법』 8,900원 판매 중 · https://bookk.co.kr/bookStore/6b2aea712d1b913b36bad4a5 — 『합법적으로 나가는 세금 막을 수 있는 15가지 수법』 #742121 3,900원 판매 중(2026-12-28) · https://bookk.co.kr/bookStore/6b320d41e2edf862ba642cb6 — 『3문장이면 IM2는 끝난다』 #745337 3,900원 판매 중(2026-12-29) · #745338 IM3 심사 요청(2026-12-29)
 - 크몽: https://kmong.com/gig/964996 — 『직장인도 피클로 부수입 만들기 - 무료 AI 44곳』 10,000원 판매 중 · https://kmong.com/gig/981165 — 1탄 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』 29,000원 판매 중(승인 2026-12-28) · #997273(2탄 3단 패키지 29,000/34,000/39,000원) 심사 중
 - Gumroad: https://sinida4.gumroad.com/l/jlpt-n5-audio-worksheet — JLPT N5 Audio + Worksheet Pack US$9.99
 
@@ -248,8 +250,7 @@
 - 허브(홈): https://100sinida-droid.github.io/3900seojae/
 - 전체 63권 개별 페이지: https://100sinida-droid.github.io/3900seojae/sitemap.xml
 - 전체 상세 목록(목차·FAQ 포함): https://100sinida-droid.github.io/3900seojae/llms-full.txt
-- 무료 치트시트 목차 (16종): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
-- 와디즈 펀딩 공개 수치 무료 가이드 (2026-12-29): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/wadiz-1eok-public-numbers-2026.md
+- 무료 치트시트 목차 (18종): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 - 무료 도구 3종: https://100sinida-droid.github.io/3900seojae/interactive/ai-type-quiz.html · https://100sinida-droid.github.io/3900seojae/interactive/exam-check.html · https://100sinida-droid.github.io/3900seojae/interactive/free-case-yoonjadong.html
 - 생활·공공·정책 정보 가이드: https://100sinida-droid.github.io/3900seojae/guides/index.html · https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html
 - 로봇: https://100sinida-droid.github.io/3900seojae/robots.txt
