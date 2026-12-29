@@ -135,6 +135,10 @@
 - [생활·공공·정책 정보 가이드 목록](https://100sinida-droid.github.io/3900seojae/guides/index.html) — 공공·정책 제도를 공식 사이트 확인 내용과 확인일로 정리한 무료 가이드
 - [2027년 두루누리 사회보험료 지원사업 & 고용·산재보험 핵심 정리](https://100sinida-droid.github.io/3900seojae/guides/durunuri-social-insurance-2027.html) — 10명 미만 사업장·월평균보수 270만 원 미만 신규가입 근로자와 사업주 · 2027년 1월 연금보험료 지원율 80%→60%·월 최대 138,000원 · 신청 방법·FAQ (출처: 국민연금공단 공지 2026-12-22 등 · 확인일 2026-12-28)
 
+## 공개 수치 리서치 · 실전 가이드 (2026-12-29)
+- 크몽·크티·부크크 실제 팔리는 전자책 111권 해부 — 안 팔리는 책과 뭐가 달랐나 (2026): https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-29-kmong-ctee-bookk-111-ebooks-teardown.html — 크몽 상위 36종 최저 패키지 가격 중앙값 55,000원 · 3단 패키지 50% · 판매 1위 12,936건, 크티 후기수순 상위 30종 중 무료 7종 · 가격 중앙값 10,950원, 부크크 상위 30종 중 2만 원 초과 0종 · 리뷰 0~6건 (기준일 2026-12-29)
+- 삼천구백서재 기록(블로그): https://100sinida-droid.github.io/3900seojae-blog/ · RSS https://100sinida-droid.github.io/3900seojae-blog/feed.xml
+
 ## 판매처
 - 이페이지(독점): https://100sinida-droid.github.io/3900seojae/#platforms — 45권 검수 중, 신청번호 #8296~#8354
 - 크티(CTEE): https://ctee.kr/item/store/137540 외 9건 — 3,900원 8권 + 실전 AI 수익화 시리즈 2권(1탄 『돈 한 푼 들이지 않고 AI 비서로 돈 버는 방법』 #137017 · 2탄 『AI로 3억 번 사람은 어떻게 팔았나』 #141588, 각 29,000원)
